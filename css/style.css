@@ -1156,3 +1156,11 @@ html[lang="en"] .t-ru { display: none; }
 [data-accent="somatone"] .app-card__name { color: var(--somatone); }
 [data-accent="somatone"] .app-card__links a:hover { color: var(--somatone); }
 .btn--somatone { background: linear-gradient(135deg, var(--somatone), var(--somatone-2)); }
+
+.lang-select {
+  font: inherit; font-size: .85rem; font-weight: 600;
+  color: inherit; background: transparent;
+  border: 1px solid rgba(128,128,128,.45); border-radius: 8px;
+  padding: 6px 10px; cursor: pointer; max-width: 11rem;
+}
+.lang-select option { color: #111; }

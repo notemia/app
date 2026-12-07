@@ -197,8 +197,8 @@ const T = {
     en: "Effective December 15, 2026"
   },
   priv_intro: {
-    ru: "Эта политика действует для приложений Гештальт мастерская, КПТ мастерская, ТА мастерская и Психоанализ мастерская. У Notemia for Mac <a href=\"https://notemia-mac.app/ru/privacy.html\">своя политика</a>.",
-    en: "This policy covers the apps Gestalt Mastery, CBT Mastery, TA Mastery and Psychoanalysis Mastery. Notemia for Mac has <a href=\"https://notemia-mac.app/privacy.html\">its own policy</a>."
+    ru: "Эта политика действует для приложений Гештальт мастерская, КПТ мастерская, ТА мастерская и Психоанализ мастерская.",
+    en: "This policy covers the apps Gestalt Mastery, CBT Mastery, TA Mastery and Psychoanalysis Mastery."
   },
   priv_app_t: {
     ru: "Данные в приложениях",
@@ -417,8 +417,9 @@ function applyTranslations() {
 }
 
 function updateLangButtons() {
-  document.querySelectorAll(".lang-btn").forEach(btn => {
-    btn.classList.toggle("active", btn.getAttribute("data-lang") === currentLang);
+  const page = (location.pathname.split("/").pop() || "index.html");
+  document.querySelectorAll(".lang-select").forEach(sel => {
+    sel.value = "/" + currentLang + "/" + page;
   });
 }
 
@@ -500,7 +501,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initFAQ();
   initSmoothScroll();
 
-  if (!isStatic) document.querySelectorAll(".lang-btn").forEach(btn => {
-    btn.addEventListener("click", () => setLang(btn.getAttribute("data-lang")));
+  document.querySelectorAll(".lang-select").forEach(sel => {
+    sel.addEventListener("change", () => { location.href = sel.value; });
   });
 });
