@@ -49,8 +49,6 @@ function build(lang, page, html) {
 
   // storefront-specific App Store links
   html = html.replace(/https:\/\/apps\.apple\.com\/[a-z]{2}\//g, `https://apps.apple.com/${lang.store}/`);
-  html = html.replace(/\sdata-i18n-href="[^"]+"/g, "");
-  html = html.replace(/(<a href=")https:\/\/apps\.apple\.com\/[a-z]{2}\/app\/psymap\/id6758890986\?mt=12/, `$1https://apps.apple.com/${lang.store}/app/psymap/id6758890986`);
 
   // logo alt texts and a broken relative fallback path
   const altMap = { "Гештальт мастерская": "gestaltist_name", "КПТ мастерская": "cbt_name", "ТА мастерская": "ta_name", "Психоанализ мастерская": "analyst_name" };

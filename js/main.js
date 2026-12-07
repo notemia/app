@@ -30,8 +30,6 @@ const T = {
     en: "The start of practice is a vulnerable stage of the profession: knowledge and responsibility are already plenty, but inner support is still scarce.<br><br>Here you'll find convenient apps that structure your knowledge, help develop practical skills, prepare for sessions and reflect on your work. Compact, structured knowledge bases for core modalities.<br><br>The goal is to help the young professional move from the anxiety of early sessions to stable, mature practice."
   },
   hero_cta:         { ru: "Смотреть приложения",       en: "View Apps" },
-  hero_notemia_cta: { ru: "AI-ассистент для практики", en: "" },
-  tag_this_spring:  { ru: "уже скоро",                  en: "Coming soon" },
   stat_apps:        { ru: "приложений",                 en: "apps" },
   stat_books:       { ru: "книг и статей",              en: "books & articles" },
 
