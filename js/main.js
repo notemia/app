@@ -187,56 +187,194 @@ const T = {
   },
   footer_copy:      { ru: "© 2026 Notemia apps. Все права защищены.", en: "© 2026 Notemia apps. All rights reserved." },
 
-  // ── Support page ──────────────────────────────
-  support_title:     { ru: "Поддержка Notemia apps",            en: "Notemia apps Support" },
-  support_sub:       { ru: "Мы всегда готовы помочь",           en: "We're here to help" },
-  support_email_t:   { ru: "Написать нам",                      en: "Email Us" },
-  support_email_d:   { ru: "Мы ответим в течение 48 часов",     en: "We'll respond within 48 hours" },
-  support_email_btn: { ru: "Отправить письмо",                   en: "Send Email" },
-  support_faq_t:     { ru: "Частые вопросы",                    en: "FAQ" },
-  support_faq_d:     { ru: "Быстрые ответы на популярные вопросы", en: "Quick answers to common questions" },
-  support_bug_t:     { ru: "Сообщить об ошибке",                en: "Report a Bug" },
-  support_bug_d:     { ru: "Укажите приложение, устройство и версию iOS/macOS", en: "Include the app name, device and iOS/macOS version" },
-  support_bug_btn:   { ru: "Сообщить",                          en: "Report" },
-
-  faq_q1: { ru: "Приложения работают без интернета?", en: "Do the apps work offline?" },
-  faq_a1: { ru: "Да. Весь контент встроен в каждое приложение. Интернет после скачивания не нужен.", en: "Yes. All content is bundled in each app. No internet required after download." },
-  faq_q2: { ru: "Нужен ли аккаунт?", en: "Do I need an account?" },
-  faq_a2: { ru: "Нет. Все данные хранятся только на вашем устройстве. Регистрация не требуется.", en: "No. All data is stored on your device only. No registration required." },
-  faq_q3: { ru: "Это замена терапии?", en: "Is this a replacement for therapy?" },
-  faq_a3: { ru: "Нет. Все приложения — образовательные инструменты. Они не заменяют терапию, супервизию или обращение к специалисту.", en: "No. All apps are educational tools. They do not replace therapy, supervision, or professional help." },
-  faq_q5: { ru: "Какие устройства поддерживаются?", en: "What devices are supported?" },
-  faq_a5: { ru: "iPhone и iPad с iOS 17+. Некоторые приложения также доступны на macOS 14+.", en: "iPhone and iPad with iOS 17+. Some apps are also available on macOS 14+." },
-
-  // ── Privacy page ──────────────────────────────
-  privacy_title: { ru: "Политика конфиденциальности Notemia apps", en: "Privacy Policy — Notemia apps" },
+  // ── Support and privacy pages (legal text: keep in step with i18n/*.json) ──
+  privacy_title: {
+    ru: "Notemia apps: политика конфиденциальности",
+    en: "Notemia apps: Privacy Policy"
+  },
   privacy_sub: {
-    ru: "Последнее обновление: декабрь 2026",
-    en: "Last updated: December 2026"
+    ru: "Действует с 15 декабря 2026 года",
+    en: "Effective December 15, 2026"
   },
   priv_intro: {
-    ru: "Настоящая политика распространяется на все приложения Notemia apps: Гештальт мастерская, КПТ мастерская, ТА мастерская и Психоанализ мастерская.",
-    en: "This policy applies to all Notemia apps: Gestalt Mastery, CBT Mastery, TA Mastery and Psychoanalysis Mastery."
+    ru: "Эта политика действует для приложений Гештальт мастерская, КПТ мастерская, ТА мастерская и Психоанализ мастерская. У Notemia for Mac <a href=\"https://notemia-mac.app/ru/privacy.html\">своя политика</a>.",
+    en: "This policy covers the apps Gestalt Mastery, CBT Mastery, TA Mastery and Psychoanalysis Mastery. Notemia for Mac has <a href=\"https://notemia-mac.app/privacy.html\">its own policy</a>."
   },
-  priv_1_t: { ru: "Ваши данные", en: "Your Data" },
-  priv_1_d: {
-    ru: "Все приложения Notemia apps хранят данные исключительно на вашем устройстве. Мы не собираем, не передаём и не продаём никакую персональную информацию. Регистрация не требуется. Трекинг отсутствует.",
-    en: "All Notemia apps store data exclusively on your device. We do not collect, transmit, or sell any personal information. No registration required. No tracking."
+  priv_app_t: {
+    ru: "Данные в приложениях",
+    en: "Data in the apps"
   },
-  priv_2_t: { ru: "Покупки и подписки", en: "Purchases and subscriptions" },
-  priv_2_d: {
-    ru: "Оплата покупок и подписок обрабатывается Apple через App Store. Мы не имеем доступа к вашим платёжным данным. Подробности — в политике конфиденциальности Apple.",
-    en: "Payments for purchases and subscriptions are processed by Apple through the App Store. We do not have access to your payment information. See Apple's privacy policy for details."
+  priv_app_1: {
+    ru: "В приложениях нет аккаунта, рекламы, аналитики и отслеживания, а у разработчика нет серверов. Всё, что вы вводите, остаётся на вашем устройстве и никогда не отправляется автоматически ни разработчику, ни кому-либо ещё. Приложения также хранят на устройстве ваши настройки, например язык и то, когда попросить оценку.",
+    en: "The apps have no account, no ads, no analytics and no tracking, and the developer has no servers. What you enter stays on your device and is never sent automatically to the developer or anyone else. The apps also keep your settings on the device, for example the language and when to ask for a rating."
   },
-  priv_3_t: { ru: "Аналитика Apple", en: "Apple Analytics" },
-  priv_3_d: {
-    ru: "Приложения распространяются через App Store. Стандартные сервисы Apple (отчёты о сбоях, аналитика App Store) могут собирать анонимизированные технические данные согласно политике Apple.",
-    en: "Apps are distributed through the App Store. Standard Apple services (crash reports, App Store analytics) may collect anonymised technical data as described in Apple's privacy policy."
+  priv_app_2: {
+    ru: "Ваш дневник, заметки, случаи и прогресс хранятся только в приложении и не попадают в резервные копии устройства, поэтому будут потеряны, если удалить приложение или потерять устройство. На iPhone и iPad они зашифрованы, пока устройство заблокировано. Диктовка распознаётся на устройстве, аудио не сохраняется. Приложение можно заблокировать с помощью Face ID, Touch ID или код-пароля.",
+    en: "Your journal, notes, cases and progress are stored only in the app and left out of device backups, so they are lost if you delete the app or lose the device. On iPhone and iPad they are encrypted while the device is locked. Dictation is recognized on the device, and the audio is not kept. You can lock the app with Face ID, Touch ID or your passcode."
   },
-  priv_4_t: { ru: "Контакт", en: "Contact" },
-  priv_4_d: {
-    ru: "По вопросам конфиденциальности: helpyoutofeel@gmail.com",
-    en: "Privacy questions: helpyoutofeel@gmail.com"
+  priv_out_t: {
+    ru: "Когда данные покидают устройство",
+    en: "When data leaves your device"
+  },
+  priv_out_1: {
+    ru: "Только когда вы делаете это сами. Если вы экспортируете PDF для супервизии (в КПТ, ТА и Психоанализ мастерских) или делитесь им, он попадает туда, куда вы его отправили, без шифрования. Если вы нажмёте на ссылку для поиска книги или понятия, в браузере откроется Google, и будет действовать политика конфиденциальности Google.",
+    en: "Only when you do it yourself. If you export or share a supervision PDF (in CBT, TA and Psychoanalysis Mastery), it goes where you send it, unencrypted. If you tap a link to search for a book or concept, Google opens in your browser, and Google's own policy applies."
+  },
+  priv_clients_t: {
+    ru: "Записи о клиентах",
+    en: "Notes about clients"
+  },
+  priv_clients_1: {
+    ru: "Если вы пишете о клиентах, ответственность за эти данные несёте вы (в ЕС и Великобритании вы — их контролёр по GDPR). Разработчик их никогда не получает. Используйте коды вместо имён, не записывайте подробности, по которым можно установить личность, и соблюдайте закон и правила своей профессии.",
+    en: "If you write about clients, you are responsible for that data (in the EU and UK you are its controller under the GDPR). The developer never receives it. Use codes instead of names, leave out details that could identify a person, and follow the law and your professional rules."
+  },
+  priv_dev_t: {
+    ru: "Какие данные получает разработчик",
+    en: "Data the developer receives"
+  },
+  priv_dev_email: {
+    ru: "<strong>Письма в поддержку.</strong> Если вы пишете нам, мы получаем ваш адрес электронной почты и письмо и используем их только для ответа (ст. 6(1)(b) и (f) GDPR). Мы храним их только столько, сколько нужно для работы с вашим обращением, и вы в любой момент можете попросить их удалить. Почту хранит Google (Gmail; США, в рамках EU–US Data Privacy Framework). Пожалуйста, не присылайте данные клиентов и свои записи.",
+    en: "<strong>Support email.</strong> If you write to us, we receive your email address and message and use them only to reply (GDPR Art. 6(1)(b) and (f)). We keep them only as long as needed to handle your request, and you can ask us to delete them at any time. Mail is stored by Google (Gmail; USA, under the EU–US Data Privacy Framework). Please don't send client data or your own records."
+  },
+  priv_dev_apple: {
+    ru: "<strong>Apple.</strong> Покупки и запрос оценки обрабатывает Apple по своей политике конфиденциальности. Apple передаёт нам сведения о продажах, а если вы согласились делиться данными с разработчиками, то и отчёты о сбоях и статистику использования; мы используем их только для исправления и улучшения приложений.",
+    en: "<strong>Apple.</strong> Apple handles purchases and the rating prompt under its own policy. It gives us sales figures and, if you agreed to share them with developers, crash reports and usage statistics, which we use only to fix and improve the apps."
+  },
+  priv_dev_none: {
+    ru: "Мы не продаём персональные данные, не передаём их для рекламы и не отслеживаем вас, поэтому не реагируем на сигнал Do Not Track. На этой странице нет файлов cookie, аналитики и сторонних шрифтов; она запоминает в браузере только выбранный язык.",
+    en: "We don't sell personal data or share it for advertising, and we don't track you, so we don't respond to Do Not Track signals. This page uses no cookies, analytics or third-party fonts; it remembers only your language choice in your browser."
+  },
+  priv_rights_t: {
+    ru: "Ваши права",
+    en: "Your rights"
+  },
+  priv_rights: {
+    ru: "Вы можете запросить у нас доступ к своим данным, их исправление, удаление или выгрузку, а также возразить против их использования, написав на helpyoutofeel@gmail.com. Данные в приложениях есть только на вашем устройстве: удалите их в приложении или вместе с приложением. Вы также можете подать жалобу в орган по защите персональных данных своей страны.",
+    en: "You can ask us to access, correct, delete or export your data, or object to its use, by emailing helpyoutofeel@gmail.com. Data in the apps is only on your device: delete it in the app or by deleting the app. You can also complain to the data-protection authority in your country."
+  },
+  priv_changes_t: {
+    ru: "Изменения",
+    en: "Changes"
+  },
+  priv_changes: {
+    ru: "Перед любым изменением в том, как приложения обращаются с данными, мы обновим эту страницу и дату на ней.",
+    en: "We will update this page and its date before any change in how the apps handle data."
+  },
+  priv_contact_t: {
+    ru: "Контакты",
+    en: "Contact"
+  },
+  developer_label: {
+    ru: "Разработчик",
+    en: "Developer"
+  },
+  support_title: {
+    ru: "Notemia apps: поддержка",
+    en: "Notemia apps: Support"
+  },
+  support_sub: {
+    ru: "Обычно отвечаем в течение нескольких рабочих дней",
+    en: "We usually reply within a few business days"
+  },
+  support_email_t: {
+    ru: "Написать нам",
+    en: "Contact us"
+  },
+  support_email_d: {
+    ru: "Вопросы, ошибки, отзывы",
+    en: "Questions, bugs, feedback"
+  },
+  support_email_btn: {
+    ru: "Написать письмо",
+    en: "Send email"
+  },
+  support_faq_t: {
+    ru: "Частые вопросы",
+    en: "Frequently asked questions"
+  },
+  support_faq_d: {
+    ru: "Короткие ответы",
+    en: "Quick answers"
+  },
+  support_bug_t: {
+    ru: "Сообщить об ошибке",
+    en: "Report a bug"
+  },
+  support_bug_d: {
+    ru: "Укажите приложение и его версию, устройство и версию iOS или macOS",
+    en: "Include the app name and version, your device and its iOS or macOS version"
+  },
+  support_bug_btn: {
+    ru: "Сообщить",
+    en: "Report"
+  },
+  support_noclient_t: {
+    ru: "Пожалуйста, не присылайте данные клиентов",
+    en: "Please don't send client data"
+  },
+  support_noclient_d: {
+    ru: "Чтобы помочь вам, нам не нужны ваши заметки, случаи или записи. Опишите проблему или пришлите снимок экрана без личных данных.",
+    en: "We don't need your notes, cases or records to help you. Describe the problem, or send a screenshot without personal details."
+  },
+  faq_q1: {
+    ru: "Приложения работают без интернета?",
+    en: "Do the apps work offline?"
+  },
+  faq_a1: {
+    ru: "Да. Всё содержимое встроено в приложение. Интернет нужен только для покупок в App Store и для ссылок, которые вы открываете.",
+    en: "Yes. All content is built into each app. The internet is needed only for App Store purchases and for links you open."
+  },
+  faq_q2: {
+    ru: "Нужен ли аккаунт?",
+    en: "Do I need an account?"
+  },
+  faq_a2: {
+    ru: "Нет. Аккаунта и регистрации нет, данные остаются на вашем устройстве. Подробнее в <a href=\"privacy.html\">политике конфиденциальности</a>.",
+    en: "No. There is no account and no registration, and your data stays on your device. See the <a href=\"privacy.html\">Privacy Policy</a>."
+  },
+  faq_q6: {
+    ru: "Перенесутся ли записи на новый iPhone?",
+    en: "Will my notes move to a new iPhone?"
+  },
+  faq_a6: {
+    ru: "Нет. Ради конфиденциальности заметки не попадают в резервные копии, поэтому остаются на этом устройстве и будут потеряны, если удалить приложение.",
+    en: "No. To keep them private, notes are left out of backups, so they stay on this device and are lost if you delete the app."
+  },
+  faq_q7: {
+    ru: "Как удалить свои данные?",
+    en: "How do I delete my data?"
+  },
+  faq_a7: {
+    ru: "В настройках приложения выберите «Удалить все данные». При удалении приложения тоже стирается всё, что оно хранило на устройстве.",
+    en: "In the app's Settings, choose “Delete all data”. Deleting the app also removes everything it kept on the device."
+  },
+  faq_q8: {
+    ru: "Покупки, восстановление и возврат",
+    en: "Purchases, restore and refunds"
+  },
+  faq_a8: {
+    ru: "Покупки проходят через Apple. Чтобы восстановить Pro, откройте в приложении экран покупки и восстановите покупки с тем же Аккаунтом Apple. Возвраты обрабатывает Apple: запрос можно отправить на <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. Это не затрагивает ваших прав по законодательству вашей страны.",
+    en: "Purchases go through Apple. To restore a Pro upgrade, open the purchase screen in the app and restore purchases with the same Apple Account. Apple handles refunds: request one at <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. This does not affect your rights under the law of your country."
+  },
+  faq_q3: {
+    ru: "Это замена терапии?",
+    en: "Is this a replacement for therapy?"
+  },
+  faq_a3: {
+    ru: "Нет. Приложения — обучающие инструменты, они не заменяют терапию, супервизию или помощь специалиста. Если вам угрожает опасность, обратитесь в местные экстренные службы.",
+    en: "No. The apps are educational tools and do not replace therapy, supervision or professional help. If you are in danger, contact your local emergency services."
+  },
+  faq_q5: {
+    ru: "Какие устройства поддерживаются?",
+    en: "Which devices are supported?"
+  },
+  faq_a5: {
+    ru: "iPhone и iPad с iOS или iPadOS 17 или новее, а если в App Store есть версия для Mac, то и Mac с macOS 14 или новее.",
+    en: "iPhone and iPad with iOS or iPadOS 17 or later and, where the App Store offers a Mac version, Mac with macOS 14 or later."
+  },
+  support_license: {
+    ru: "Лицензия: <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\">стандартное лицензионное соглашение Apple</a>.",
+    en: "License: <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\">Apple's Standard EULA</a>."
   }
 };
 
