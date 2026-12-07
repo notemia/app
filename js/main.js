@@ -38,10 +38,6 @@ const T = {
     ru: "Выберите направление",
     en: "Choose Your Direction"
   },
-  apps_sub: {
-    ru: "Четыре навигатора по основным методам психотерапии: гештальт, КПТ, транзакционный анализ и психоанализ.",
-    en: "Four navigators for core psychotherapy methods: Gestalt, CBT, transactional analysis and psychoanalysis."
-  },
 
   // ── Domain dividers ───────────────────────────
   domain_k:          { ru: "Направление",                    en: "Domain" },
