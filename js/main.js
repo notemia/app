@@ -7,8 +7,8 @@ const T = {
 
   // ── Meta ──────────────────────────────────────
   meta_title: {
-    ru: "Notemia apps — приложения для психологов и их клиентов",
-    en: "Notemia apps — apps for psychologists and their clients"
+    ru: "Notemia apps — приложения для психологов",
+    en: "Notemia apps — apps for psychologists"
   },
 
   // ── Nav ───────────────────────────────────────
@@ -21,12 +21,14 @@ const T = {
   // ── Hero ──────────────────────────────────────
   hero_badge:   { ru: "Приложения для iPhone, iPad и Mac", en: "Apps for iPhone, iPad and Mac" },
   hero_title_1: { ru: "Инструменты для",              en: "Tools for" },
-  hero_title_2: { ru: "психологов и клиентов",        en: "psychologists & clients" },
-  hero_sub: {
-    ru: "Начало практики для психолога — уязвимый этап профессии: знаний и ответственности уже много, а внутренней опоры ещё мало.<br><br>Здесь вы найдете удобные приложения, которые структурируют ваши знания, помогут развивать практические навыки, готовиться к сессиям, осмыслять свою работу. Это сжатые и структурированные базы знаний по основным модальностям и типовым запросам. А для клиентов — приложения поддержки между встречами.<br><br>Цель — помочь молодому специалисту перейти от тревоги первых сессий к устойчивой и зрелой практике.",
-    en: "The start of practice is a vulnerable stage of the profession: knowledge and responsibility are already plenty, but inner support is still scarce.<br><br>Here you'll find convenient apps that structure your knowledge, help develop practical skills, prepare for sessions and reflect on your work. Compact, structured knowledge bases for core modalities and typical client requests. And for clients — apps that support the process between sessions.<br><br>The goal is to help the young professional move from the anxiety of early sessions to stable, mature practice."
+  hero_title_2: {
+    ru: "психологов",
+    en: "psychologists"
   },
-  psymap_appstore:  { ru: "https://apps.apple.com/ru/app/psymap/id6758890986?mt=12", en: "https://apps.apple.com/en/app/psymap/id6758890986?mt=12" },
+  hero_sub: {
+    ru: "Начало практики для психолога — уязвимый этап профессии: знаний и ответственности уже много, а внутренней опоры ещё мало.<br><br>Здесь вы найдете удобные приложения, которые структурируют ваши знания, помогут развивать практические навыки, готовиться к сессиям, осмыслять свою работу. Это сжатые и структурированные базы знаний по основным модальностям.<br><br>Цель — помочь молодому специалисту перейти от тревоги первых сессий к устойчивой и зрелой практике.",
+    en: "The start of practice is a vulnerable stage of the profession: knowledge and responsibility are already plenty, but inner support is still scarce.<br><br>Here you'll find convenient apps that structure your knowledge, help develop practical skills, prepare for sessions and reflect on your work. Compact, structured knowledge bases for core modalities.<br><br>The goal is to help the young professional move from the anxiety of early sessions to stable, mature practice."
+  },
   hero_cta:         { ru: "Смотреть приложения",       en: "View Apps" },
   hero_notemia_cta: { ru: "AI-ассистент для практики", en: "" },
   tag_this_spring:  { ru: "уже скоро",                  en: "Coming soon" },
@@ -39,8 +41,8 @@ const T = {
     en: "Choose Your Direction"
   },
   apps_sub: {
-    ru: "Каждое приложение решает конкретную задачу: для психологов — по своей модальности, для клиентов — между сессиями.",
-    en: "Each app solves a concrete task: for psychologists, by modality; for clients, between sessions."
+    ru: "Четыре навигатора по основным методам психотерапии: гештальт, КПТ, транзакционный анализ и психоанализ.",
+    en: "Four navigators for core psychotherapy methods: Gestalt, CBT, transactional analysis and psychoanalysis."
   },
 
   // ── Domain dividers ───────────────────────────
@@ -51,25 +53,10 @@ const T = {
   // ── Group headers ─────────────────────────────
   group_pro_label:    { ru: "Для психологов",                    en: "For Psychologists" },
   group_pro_title:    { ru: "Профессиональный рост и рефлексия", en: "Professional Growth & Reflection" },
-  group_pro_count:    { ru: "5 приложений",                      en: "5 apps" },
-  group_clients_label: { ru: "Для клиентов",                     en: "For Clients" },
-  group_clients_title: { ru: "Самопомощь между сессиями",        en: "Self-Help Between Sessions" },
-  group_clients_count: { ru: "3 приложения",                     en: "3 apps" },
-
-  // ── PsyMap ────────────────────────────────────
-  psymap_badge:   { ru: "Для специалистов", en: "For Professionals" },
-  psymap_tagline: {
-    ru: "Учебный навигатор для студентов и начинающих психологов",
-    en: "Study navigator for psychology students and beginners"
+  group_pro_count: {
+    ru: "4 приложения",
+    en: "4 apps"
   },
-  psymap_desc: {
-    ru: "20 типичных запросов клиентов с навигатором: формулировки, подготовка к сессии, красные флаги, супервизия. 6 модальностей, 50+ брифов книг, научные статьи. Всё в одном месте от первого клиента до уверенной практики.",
-    en: "20 typical client requests with a navigator: formulations, session prep, red flags, supervision. 6 modalities, 50+ book briefs, scientific articles. Everything in one place from the first client to confident practice."
-  },
-  psymap_f1: { ru: "20 запросов клиентов", en: "20 client requests" },
-  psymap_f2: { ru: "6 модальностей",       en: "6 modalities" },
-  psymap_f3: { ru: "50+ книг",             en: "50+ books" },
-  psymap_f4: { ru: "Офлайн",               en: "Offline" },
 
   // ── Becoming Analyst / Психоанализ мастерская ──────────────────────────
   analyst_name:    { ru: "Психоанализ мастерская", en: "Psychoanalysis Mastery" },
@@ -135,43 +122,6 @@ const T = {
   ta_f3: { ru: "Способности",  en: "Capabilities" },
   ta_f4: { ru: "Книги",        en: "Books" },
 
-  // ── 2Reframe ──────────────────────────────────
-  reframe_badge:   { ru: "Мысли и убеждения", en: "Thoughts & Beliefs" },
-  reframe_tagline: { ru: "Превратите шум мыслей в ясность", en: "Turn mental noise into clarity" },
-  reframe_desc: {
-    ru: "Дневник когнитивной работы. Запишите мысль, исследуйте 14 когнитивных искажений (Бек, Бёрнс), проанализируйте доказательства «за» и «против», переосмыслите с помощью 8 структурированных упражнений. Идеален как домашнее задание в терапии.",
-    en: "Cognitive journal. Write down a thought, explore 14 cognitive distortions (Beck, Burns), analyze evidence for and against, reframe with 8 structured exercises. Ideal as therapy homework."
-  },
-  reframe_f1: { ru: "14 искажений", en: "14 distortions" },
-  reframe_f2: { ru: "8 упражнений", en: "8 exercises" },
-  reframe_f3: { ru: "Дневник",      en: "Journal" },
-  reframe_f4: { ru: "Статистика",   en: "Insights" },
-
-  // ── Learn to Feel ─────────────────────────────
-  feelit_name:    { ru: "Learn to Feel",             en: "Learn to Feel" },
-  feelit_badge:   { ru: "Эмоции и тело",             en: "Emotions & Body" },
-  feelit_tagline: { ru: "Распознавание эмоций через тело", en: "Recognise emotions through the body" },
-  feelit_desc: {
-    ru: "Чек-ин за 60 секунд: отметьте ощущения на силуэте тела, ответьте на уточняющие вопросы — получите гипотезы эмоций с объяснением. 8 микропрактик регуляции по 60–120 секунд. Автоматическая стабилизация при высокой интенсивности.",
-    en: "60-second check-in: mark sensations on a body silhouette, answer clarifying questions — get emotion hypotheses with explanation. 8 regulation micro-practices (60–120 sec). Automatic stabilisation at high intensity."
-  },
-  feelit_f1: { ru: "14 эмоций",    en: "14 emotions" },
-  feelit_f2: { ru: "8 практик",    en: "8 practices" },
-  feelit_f3: { ru: "Силуэт тела",  en: "Body silhouette" },
-  feelit_f4: { ru: "Стабилизация", en: "Stabilisation" },
-
-  // ── Couple Bridge ─────────────────────────────
-  couple_badge:   { ru: "Отношения", en: "Relationships" },
-  couple_tagline: { ru: "Научный гид по отношениям", en: "Science-based relationship guide" },
-  couple_desc: {
-    ru: "40+ лет исследований Готтмана, Джонсон, Перель и Фишер в одном приложении. 7 стадий отношений, 10 кризисов с доказательными стратегиями, паттерны привязанности, 8 измерений отношений. Понимайте динамику, проходите кризисы, растите вместе.",
-    en: "40+ years of research by Gottman, Johnson, Perel & Fisher in one app. 7 relationship stages, 10 crises with evidence-based strategies, attachment patterns, 8 relationship dimensions. Understand dynamics, navigate crises, grow together."
-  },
-  couple_f1: { ru: "7 стадий отношений", en: "7 relationship stages" },
-  couple_f2: { ru: "10 кризисов",        en: "10 crises" },
-  couple_f3: { ru: "Привязанность",      en: "Attachment" },
-  couple_f4: { ru: "50+ ресурсов",       en: "50+ resources" },
-
   cta_appstore: { ru: "App Store", en: "App Store" },
 
   // ── Audience ──────────────────────────────────
@@ -180,23 +130,18 @@ const T = {
 
   aud_student_t: { ru: "Студенты и начинающие", en: "Students & Beginners" },
   aud_student_d: {
-    ru: "PsyMap — навигатор с первого клиента. Гештальт мастерская, КПТ мастерская, ТА мастерская и Психоанализ мастерская помогут войти в профессию через концепции и клинические сценарии.",
-    en: "PsyMap is your navigator from the first client. Gestalt Mastery, CBT Mastery, TA Mastery and Psychoanalysis Mastery help you enter the profession through concepts and clinical scenarios."
+    ru: "Гештальт мастерская, КПТ мастерская, ТА мастерская и Психоанализ мастерская помогут войти в профессию через концепции и клинические сценарии.",
+    en: "Gestalt Mastery, CBT Mastery, TA Mastery and Psychoanalysis Mastery help you enter the profession through concepts and clinical scenarios."
   },
   aud_pract_t: { ru: "Практикующие психологи", en: "Practicing Psychologists" },
   aud_pract_d: {
-    ru: "Инструменты для каждого направления: КПТ, гештальт, психоанализ, транзакционный анализ. Рекомендуйте клиентам 2Reframe и Learn to Feel для работы между сессиями.",
-    en: "Tools for every modality: CBT, Gestalt, psychoanalysis, transactional analysis. Recommend 2Reframe and Learn to Feel to clients for between-session work."
+    ru: "Инструменты для каждого направления: КПТ, гештальт, психоанализ, транзакционный анализ. Помогают готовиться к сессиям и осмыслять работу после них.",
+    en: "Tools for every modality: CBT, Gestalt, psychoanalysis, transactional analysis. They help you prepare for sessions and reflect on them afterwards."
   },
   aud_analyst_t: { ru: "Аналитики и супервизоры", en: "Analysts & Supervisors" },
   aud_analyst_d: {
     ru: "Психоанализ мастерская — навигатор для рефлексии и роста. Полезно рекомендовать супервизируемым для самостоятельной работы между встречами.",
     en: "Psychoanalysis Mastery — a navigator for reflection and growth. Useful to recommend to supervisees for independent work between sessions."
-  },
-  aud_client_t: { ru: "Клиенты и пары", en: "Clients & Couples" },
-  aud_client_d: {
-    ru: "2Reframe — для работы с мыслями. Learn to Feel — для понимания эмоций через тело. Couple Bridge — для осмысления отношений.",
-    en: "2Reframe — for thought work. Learn to Feel — for understanding emotions through the body. Couple Bridge — for relationship insight."
   },
 
   // ── Principles ────────────────────────────────
@@ -242,7 +187,10 @@ const T = {
   footer_apps_h:    { ru: "Приложения",                          en: "Apps" },
   footer_links_h:   { ru: "Ссылки",                             en: "Links" },
   footer_contact_h: { ru: "Контакт",                            en: "Contact" },
-  footer_desc:      { ru: "Приложения для психологов и их клиентов", en: "Apps for psychologists and their clients" },
+  footer_desc: {
+    ru: "Приложения для психологов",
+    en: "Apps for psychologists"
+  },
   footer_copy:      { ru: "© 2026 Notemia apps. Все права защищены.", en: "© 2026 Notemia apps. All rights reserved." },
 
   // ── Support page ──────────────────────────────
@@ -268,10 +216,13 @@ const T = {
 
   // ── Privacy page ──────────────────────────────
   privacy_title: { ru: "Политика конфиденциальности Notemia apps", en: "Privacy Policy — Notemia apps" },
-  privacy_sub:   { ru: "Последнее обновление: ноябрь 2026",        en: "Last updated: November 2026" },
+  privacy_sub: {
+    ru: "Последнее обновление: декабрь 2026",
+    en: "Last updated: December 2026"
+  },
   priv_intro: {
-    ru: "Настоящая политика распространяется на все приложения Notemia apps: PsyMap, Couple Bridge, 2Reframe, Learn to Feel, Гештальт мастерская, КПТ мастерская, ТА мастерская и Психоанализ мастерская.",
-    en: "This policy applies to all Notemia apps: PsyMap, Couple Bridge, 2Reframe, Learn to Feel, Gestalt Mastery, CBT Mastery, TA Mastery and Psychoanalysis Mastery."
+    ru: "Настоящая политика распространяется на все приложения Notemia apps: Гештальт мастерская, КПТ мастерская, ТА мастерская и Психоанализ мастерская.",
+    en: "This policy applies to all Notemia apps: Gestalt Mastery, CBT Mastery, TA Mastery and Psychoanalysis Mastery."
   },
   priv_1_t: { ru: "Ваши данные", en: "Your Data" },
   priv_1_d: {

@@ -659,6 +659,7 @@ ul, ol { list-style: none; }
   grid-template-columns: repeat(4, 1fr);
   gap: 24px;
 }
+.audience__grid--3 { grid-template-columns: repeat(3, 1fr); }
 
 .audience__card {
   background: var(--bg-card);
