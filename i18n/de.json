@@ -121,6 +121,9 @@
  "faq_q7": "Wie lösche ich meine Daten?",
  "faq_a7": "Wählen Sie in den Einstellungen der App „Alle Daten löschen“. Wenn Sie die App löschen, wird außerdem alles entfernt, was sie auf dem Gerät gespeichert hat.",
  "faq_q8": "Käufe, Wiederherstellung und Erstattungen",
- "faq_a8": "Käufe werden über Apple abgewickelt. Um ein Pro-Upgrade wiederherzustellen, öffnen Sie in der App den Kaufbildschirm und stellen Sie die Käufe mit demselben Apple Account wieder her. Erstattungen bearbeitet Apple: Beantragen Sie sie unter <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. Ihre gesetzlichen Rechte in Ihrem Land bleiben davon unberührt.",
- "support_license": "Lizenz: <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\">Standard-EULA von Apple</a>."
+ "faq_a8": "TA Mastery ist kostenlos und hat keine Käufe. Käufe werden über Apple abgewickelt. Um ein Pro-Upgrade wiederherzustellen, öffnen Sie in der App den Kaufbildschirm und stellen Sie die Käufe mit demselben Apple Account wieder her. Erstattungen bearbeitet Apple: Beantragen Sie sie unter <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. Ihre gesetzlichen Rechte in Ihrem Land bleiben davon unberührt.",
+ "support_license": "Lizenz: <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\">Standard-EULA von Apple</a>.",
+ "priv_kind": "Die Mastery-Apps sind Lern- und Nachschlagewerke zu einem Verfahren, wie ein Buch mit Übungen: Konzepte, klinische Szenarien, Bücher und Übungen sind in die App eingebaut und funktionieren offline. Sie müssen nichts aufschreiben. Wenn Sie möchten, können Sie ein Journal und Notizen zu Konzepten führen; in CBT, TA und Psychoanalysis Mastery können Sie außerdem Fälle unter einem Kürzel durcharbeiten und sich auf die Supervision vorbereiten.",
+ "faq_q0": "Was sind das für Apps?",
+ "faq_a0": "Lern- und Nachschlagewerke zu Gestalttherapie, KVT, Transaktionsanalyse und Psychoanalyse: Konzepte, klinische Szenarien, Bücher und Übungen. Man nutzt sie wie ein Buch mit Übungen. Eigene Notizen sind freiwillig."
 }

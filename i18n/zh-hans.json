@@ -121,6 +121,9 @@
  "faq_q7": "如何删除我的数据？",
  "faq_a7": "在应用的“设置”中选择“删除所有数据”。删除应用也会移除该应用在设备上保存的所有内容。",
  "faq_q8": "购买、恢复购买和退款",
- "faq_a8": "购买通过 Apple 完成。要恢复 Pro 升级，请在应用中打开购买界面，并使用同一个 Apple 账户恢复购买。退款由 Apple 处理：请前往 <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a> 申请。这不影响您依据所在国家或地区法律享有的权利。",
- "support_license": "许可协议：<a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\">Apple 标准最终用户许可协议（EULA）</a>。"
+ "faq_a8": "TA Mastery 免费，没有应用内购买。购买通过 Apple 完成。要恢复 Pro 升级，请在应用中打开购买界面，并使用同一个 Apple 账户恢复购买。退款由 Apple 处理：请前往 <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a> 申请。这不影响您依据所在国家或地区法律享有的权利。",
+ "support_license": "许可协议：<a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\">Apple 标准最终用户许可协议（EULA）</a>。",
+ "priv_kind": "Mastery 系列是针对某一取向的学习参考应用，就像一本带练习的书：概念、临床情境、书目和练习都内置在应用中，离线即可使用。你不必写任何内容。如果愿意，可以写日记和概念笔记；在 CBT、TA 和 Psychoanalysis Mastery 中，还可以用代号整理个案并为督导做准备。",
+ "faq_q0": "这些是什么应用？",
+ "faq_a0": "格式塔、认知行为疗法、沟通分析和精神分析的学习参考：概念、临床情境、书目和练习。用起来就像一本带练习的书。个人笔记可写可不写。"
 }

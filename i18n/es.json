@@ -121,6 +121,9 @@
  "faq_q7": "¿Cómo elimino mis datos?",
  "faq_a7": "En los Ajustes de la app, elige «Eliminar todos los datos». Al eliminar la app también se borra todo lo que guardaba en el dispositivo.",
  "faq_q8": "Compras, restauración y reembolsos",
- "faq_a8": "Las compras se hacen a través de Apple. Para restaurar la mejora Pro, abre la pantalla de compra en la app y restaura las compras con la misma Cuenta de Apple. Los reembolsos los gestiona Apple: solicítalos en <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. Esto no limita los derechos que te reconoce la legislación de tu país.",
- "support_license": "Licencia: <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\">EULA estándar de Apple</a>."
+ "faq_a8": "TA Mastery es gratuita y no tiene compras. Las compras se hacen a través de Apple. Para restaurar la mejora Pro, abre la pantalla de compra en la app y restaura las compras con la misma Cuenta de Apple. Los reembolsos los gestiona Apple: solicítalos en <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. Esto no limita los derechos que te reconoce la legislación de tu país.",
+ "support_license": "Licencia: <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\">EULA estándar de Apple</a>.",
+ "priv_kind": "Las apps Mastery son guías de estudio de un enfoque, como un libro con ejercicios: los conceptos, escenarios clínicos, libros y prácticas están incluidos en la app y funcionan sin conexión. No hace falta escribir nada. Si quieres, puedes llevar un diario y notas sobre conceptos; en CBT, TA y Psychoanalysis Mastery también puedes trabajar casos con un código y preparar la supervisión.",
+ "faq_q0": "¿Qué son estas apps?",
+ "faq_a0": "Guías de estudio de Gestalt, TCC, análisis transaccional y psicoanálisis: conceptos, escenarios clínicos, libros y prácticas. Se usan como un libro con ejercicios. Las notas personales son opcionales."
 }

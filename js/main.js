@@ -200,6 +200,10 @@ const T = {
     ru: "Эта политика действует для приложений Гештальт мастерская, КПТ мастерская, ТА мастерская и Психоанализ мастерская.",
     en: "This policy covers the apps Gestalt Mastery, CBT Mastery, TA Mastery and Psychoanalysis Mastery."
   },
+  priv_kind: {
+    ru: "Мастерские — учебные справочники по методу, как книга с практикой: понятия, клинические сценарии, книги и упражнения встроены в приложение и работают без интернета. Записи вести не обязательно. Если хотите, можно вести дневник и заметки к понятиям, а в КПТ, ТА и Психоанализ мастерских — разбирать случаи под условным кодом и готовиться к супервизии.",
+    en: "The Mastery apps are study references for a method, like a book with exercises: concepts, clinical scenarios, books and practices are built into the app and work offline. You don't have to write anything. If you want, you can keep a journal and notes on concepts, and in CBT, TA and Psychoanalysis Mastery you can also work through cases under a code name and prepare for supervision."
+  },
   priv_app_t: {
     ru: "Данные в приложениях",
     en: "Data in the apps"
@@ -316,6 +320,14 @@ const T = {
     ru: "Чтобы помочь вам, нам не нужны ваши заметки, случаи или записи. Опишите проблему или пришлите снимок экрана без личных данных.",
     en: "We don't need your notes, cases or records to help you. Describe the problem, or send a screenshot without personal details."
   },
+  faq_q0: {
+    ru: "Что это за приложения?",
+    en: "What are these apps?"
+  },
+  faq_a0: {
+    ru: "Учебные справочники по гештальту, КПТ, транзакционному анализу и психоанализу: понятия, клинические сценарии, книги и практики. Ими пользуются как книгой с упражнениями. Личные записи — по желанию.",
+    en: "Study references for Gestalt, CBT, transactional analysis and psychoanalysis: concepts, clinical scenarios, books and practices. You use them like a book with exercises. Personal notes are optional."
+  },
   faq_q1: {
     ru: "Приложения работают без интернета?",
     en: "Do the apps work offline?"
@@ -353,8 +365,8 @@ const T = {
     en: "Purchases, restore and refunds"
   },
   faq_a8: {
-    ru: "Покупки проходят через Apple. Чтобы восстановить Pro, откройте в приложении экран покупки и восстановите покупки с тем же Аккаунтом Apple. Возвраты обрабатывает Apple: запрос можно отправить на <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. Это не затрагивает ваших прав по законодательству вашей страны.",
-    en: "Purchases go through Apple. To restore a Pro upgrade, open the purchase screen in the app and restore purchases with the same Apple Account. Apple handles refunds: request one at <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. This does not affect your rights under the law of your country."
+    ru: "ТА мастерская бесплатна, покупок в ней нет. Покупки проходят через Apple. Чтобы восстановить Pro, откройте в приложении экран покупки и восстановите покупки с тем же Аккаунтом Apple. Возвраты обрабатывает Apple: запрос можно отправить на <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. Это не затрагивает ваших прав по законодательству вашей страны.",
+    en: "TA Mastery is free and has no purchases. Purchases go through Apple. To restore a Pro upgrade, open the purchase screen in the app and restore purchases with the same Apple Account. Apple handles refunds: request one at <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. This does not affect your rights under the law of your country."
   },
   faq_q3: {
     ru: "Это замена терапии?",

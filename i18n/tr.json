@@ -121,6 +121,9 @@
  "faq_q7": "Verilerimi nasıl silerim?",
  "faq_a7": "Uygulamanın Ayarlar bölümünde “Tüm verileri sil” seçeneğini kullanın. Uygulamayı sildiğinizde, uygulamanın cihazda tuttuğu her şey de kaldırılır.",
  "faq_q8": "Satın alımlar, geri yükleme ve iadeler",
- "faq_a8": "Satın alımlar Apple üzerinden yapılır. Pro yükseltmesini geri yüklemek için uygulamada satın alma ekranını açın ve aynı Apple Hesabı ile satın alımları geri yükleyin. İadeleri Apple yürütür: iade talebinizi <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a> adresinden iletebilirsiniz. Bu, ülkenizin yasalarından doğan haklarınızı etkilemez.",
- "support_license": "Lisans: <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\">Apple Standart Son Kullanıcı Lisans Sözleşmesi (EULA)</a>."
+ "faq_a8": "TA Mastery ücretsizdir, satın alma içermez. Satın alımlar Apple üzerinden yapılır. Pro yükseltmesini geri yüklemek için uygulamada satın alma ekranını açın ve aynı Apple Hesabı ile satın alımları geri yükleyin. İadeleri Apple yürütür: iade talebinizi <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a> adresinden iletebilirsiniz. Bu, ülkenizin yasalarından doğan haklarınızı etkilemez.",
+ "support_license": "Lisans: <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\">Apple Standart Son Kullanıcı Lisans Sözleşmesi (EULA)</a>.",
+ "priv_kind": "Mastery uygulamaları bir yaklaşım için çalışma ve başvuru kaynaklarıdır, alıştırmalı bir kitap gibi: kavramlar, klinik senaryolar, kitaplar ve uygulamalar uygulamanın içindedir ve internetsiz çalışır. Bir şey yazmanız gerekmez. İsterseniz günlük ve kavram notları tutabilir; CBT, TA ve Psychoanalysis Mastery'de ayrıca vakaları bir kodla inceleyip süpervizyona hazırlanabilirsiniz.",
+ "faq_q0": "Bu uygulamalar nedir?",
+ "faq_a0": "Gestalt, BDT, transaksiyonel analiz ve psikanaliz için çalışma kaynakları: kavramlar, klinik senaryolar, kitaplar ve uygulamalar. Alıştırmalı bir kitap gibi kullanılır. Kişisel notlar isteğe bağlıdır."
 }
