@@ -60,8 +60,8 @@ const T = {
     en: "Navigator for Psychoanalysis. Structured database of concepts, scenarios and practices for systemic understanding of the method."
   },
   analyst_desc: {
-    ru: "Учебно-справочный навигатор: концепции, клинические сценарии, ключевые способности, рекомендуемые книги. Подготовка к сессии и рефлексия после. Дневник аналитика. Не заменяет обучение, личную терапию и супервизию.",
-    en: "Educational reference navigator: concepts, clinical scenarios, core capabilities, recommended books. Session preparation and post-session reflection. Analyst journal. Does not replace training, personal therapy and supervision."
+    ru: "Учебно-справочный навигатор: концепции, сценарии, ключевые способности, рекомендуемые книги. Подготовка к сессии и рефлексия после. Дневник аналитика. Не заменяет обучение, личную терапию и супервизию.",
+    en: "Educational reference navigator: concepts, scenarios, core capabilities, recommended books. Session preparation and post-session reflection. Analyst journal. Does not replace training, personal therapy and supervision."
   },
   analyst_f1: { ru: "Концепции",       en: "Concepts" },
   analyst_f2: { ru: "Сценарии",        en: "Scenarios" },
@@ -76,8 +76,8 @@ const T = {
     en: "Navigator for CBT. Structured database of concepts, scenarios and practices for systemic understanding of the method."
   },
   cbt_desc: {
-    ru: "Учебно-справочный навигатор: 30 концепций когнитивной модели, 80 клинических виньеток, 10 протоколов, тренажёр искажений. Формулировка случая, запись мыслей, поведенческие эксперименты. Не заменяет обучение, личную терапию и супервизию.",
-    en: "Educational reference navigator: 30 cognitive model concepts, 80 clinical vignettes, 10 protocols, distortion trainer. Case formulation, thought record, behavioral experiments. Does not replace training, personal therapy and supervision."
+    ru: "Учебно-справочный навигатор: 30 концепций когнитивной модели, 80 учебных виньеток, 10 протоколов, тренажёр искажений. Формулировка случая, запись мыслей, поведенческие эксперименты. Не заменяет обучение, личную терапию и супервизию.",
+    en: "Educational reference navigator: 30 cognitive model concepts, 80 case vignettes, 10 protocols, distortion trainer. Case formulation, thought record, behavioral experiments. Does not replace training, personal therapy and supervision."
   },
   cbt_f1: { ru: "80 виньеток",         en: "80 vignettes" },
   cbt_f2: { ru: "10 протоколов",       en: "10 protocols" },
@@ -124,8 +124,8 @@ const T = {
 
   aud_student_t: { ru: "Студенты и начинающие", en: "Students & Beginners" },
   aud_student_d: {
-    ru: "Гештальт мастерская, КПТ мастерская, ТА мастерская и Психоанализ мастерская помогут войти в профессию через концепции и клинические сценарии.",
-    en: "Gestalt Mastery, CBT Mastery, TA Mastery and Psychoanalysis Mastery help you enter the profession through concepts and clinical scenarios."
+    ru: "Гештальт мастерская, КПТ мастерская, ТА мастерская и Психоанализ мастерская помогут войти в профессию через концепции и сценарии.",
+    en: "Gestalt Mastery, CBT Mastery, TA Mastery and Psychoanalysis Mastery help you enter the profession through concepts and scenarios."
   },
   aud_pract_t: { ru: "Практикующие психологи", en: "Practicing Psychologists" },
   aud_pract_d: {
@@ -159,8 +159,8 @@ const T = {
   },
   princ_4_t: { ru: "Не заменяет специалиста", en: "Not a Replacement" },
   princ_4_d: {
-    ru: "Приложения — инструменты для обучения и самопомощи, не замена терапии и супервизии. В случае кризиса — всегда к специалисту.",
-    en: "These are learning and self-help tools, not replacements for therapy and supervision. In a crisis — always contact a professional."
+    ru: "Приложения — инструменты для обучения, не замена терапии и супервизии. В случае кризиса — всегда к специалисту.",
+    en: "These are learning tools, not replacements for therapy and supervision. In a crisis — always contact a professional."
   },
 
   // ── CTA ───────────────────────────────────────
@@ -201,8 +201,8 @@ const T = {
     en: "This policy covers the apps Gestalt Mastery, CBT Mastery, TA Mastery and Psychoanalysis Mastery."
   },
   priv_kind: {
-    ru: "Мастерские — учебные справочники по методу, как книга с практикой: понятия, клинические сценарии, книги и упражнения встроены в приложение и работают без интернета. Записи вести не обязательно. Если хотите, можно вести дневник и заметки к понятиям, а в КПТ, ТА и Психоанализ мастерских — разбирать случаи под условным кодом и готовиться к супервизии.",
-    en: "The Mastery apps are study references for a method, like a book with exercises: concepts, clinical scenarios, books and practices are built into the app and work offline. You don't have to write anything. If you want, you can keep a journal and notes on concepts, and in CBT, TA and Psychoanalysis Mastery you can also work through cases under a code name and prepare for supervision."
+    ru: "Мастерские — учебные справочники по методу, как книга с практикой: понятия, сценарии, книги и упражнения встроены в приложение и работают без интернета. Записи вести не обязательно. Если хотите, можно вести дневник и заметки к понятиям, а в КПТ, ТА и Психоанализ мастерских — разбирать случаи под условным кодом и готовиться к супервизии.",
+    en: "The Mastery apps are study references for a method, like a book with exercises: concepts, scenarios, books and practices are built into the app and work offline. You don't have to write anything. If you want, you can keep a journal and notes on concepts, and in CBT, TA and Psychoanalysis Mastery you can also work through cases under a code name and prepare for supervision."
   },
   priv_app_t: {
     ru: "Данные в приложениях",
