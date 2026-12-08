@@ -76,12 +76,12 @@ const T = {
     en: "Navigator for CBT. Structured database of concepts, scenarios and practices for systemic understanding of the method."
   },
   cbt_desc: {
-    ru: "Учебно-справочный навигатор: 30 концепций когнитивной модели, 80 учебных виньеток, 10 протоколов, тренажёр искажений. Формулировка случая, запись мыслей, поведенческие эксперименты. Не заменяет обучение, личную терапию и супервизию.",
-    en: "Educational reference navigator: 30 cognitive model concepts, 80 case vignettes, 10 protocols, distortion trainer. Case formulation, thought record, behavioral experiments. Does not replace training, personal therapy and supervision."
+    ru: "Учебно-справочный навигатор: 30 концепций когнитивной модели, 80 учебных виньеток, 10 протоколов, тренажёр искажений. Учебная формулировка случая, запись мыслей, поведенческие эксперименты. Не заменяет обучение, личную терапию и супервизию.",
+    en: "Educational reference navigator: 30 cognitive model concepts, 80 case vignettes, 10 protocols, distortion trainer. Practice case formulation, thought record, behavioral experiments. Does not replace training, personal therapy and supervision."
   },
   cbt_f1: { ru: "80 виньеток",         en: "80 vignettes" },
   cbt_f2: { ru: "10 протоколов",       en: "10 protocols" },
-  cbt_f3: { ru: "Формулировка случая", en: "Case Formulation" },
+  cbt_f3: { ru: "Учебная формулировка случая", en: "Practice Case Formulation" },
   cbt_f4: { ru: "Тренажёр искажений",  en: "Distortion Trainer" },
 
   // ── Becoming Gestaltist / Гештальт мастерская ───────────────────────
