@@ -229,8 +229,8 @@ const T = {
     en: "Notes about clients"
   },
   priv_clients_1: {
-    ru: "Если вы пишете о клиентах, ответственность за эти данные несёте вы (в ЕС и Великобритании вы — их контролёр по GDPR). Разработчик их никогда не получает. Используйте коды вместо имён, не записывайте подробности, по которым можно установить личность, и соблюдайте закон и правила своей профессии.",
-    en: "If you write about clients, you are responsible for that data (in the EU and UK you are its controller under the GDPR). The developer never receives it. Use codes instead of names, leave out details that could identify a person, and follow the law and your professional rules."
+    ru: "Если вы пишете о клиентах, ответственность за эти данные несёте вы (в ЕС и Великобритании вы — их контролёр по GDPR). Разработчик их никогда не получает. Используйте коды вместо имён, не записывайте подробности, по которым можно установить личность, и соблюдайте закон и правила своей профессии. Записи о психическом здоровье человека относятся к данным о здоровье — особой категории по ст. 9 GDPR.",
+    en: "If you write about clients, you are responsible for that data (in the EU and UK you are its controller under the GDPR). The developer never receives it. Use codes instead of names, leave out details that could identify a person, and follow the law and your professional rules. Notes about a person's mental health are health data, a special category under Art. 9 of the GDPR."
   },
   priv_dev_t: {
     ru: "Какие данные получает разработчик",
@@ -241,12 +241,12 @@ const T = {
     en: "<strong>Support email.</strong> If you write to us, we receive your email address and message and use them only to reply (GDPR Art. 6(1)(b) and (f)). We keep them only as long as needed to handle your request, and you can ask us to delete them at any time. Mail is stored by Google (Gmail; USA, under the EU–US Data Privacy Framework). Please don't send client data or your own records."
   },
   priv_dev_apple: {
-    ru: "<strong>Apple.</strong> Покупки и запрос оценки обрабатывает Apple по своей политике конфиденциальности. Apple передаёт нам сведения о продажах, а если вы согласились делиться данными с разработчиками, то и отчёты о сбоях и статистику использования; мы используем их только для исправления и улучшения приложений.",
-    en: "<strong>Apple.</strong> Apple handles purchases and the rating prompt under its own policy. It gives us sales figures and, if you agreed to share them with developers, crash reports and usage statistics, which we use only to fix and improve the apps."
+    ru: "<strong>Apple.</strong> Покупки и запрос оценки обрабатывает Apple по своей политике конфиденциальности. Apple передаёт нам сведения о продажах, а если вы согласились делиться данными с разработчиками, то и отчёты о сбоях и статистику использования; мы используем их только для исправления и улучшения приложений. Основание — наш законный интерес в том, чтобы приложения работали без ошибок (ст. 6(1)(f) GDPR).",
+    en: "<strong>Apple.</strong> Apple handles purchases and the rating prompt under its own policy. It gives us sales figures and, if you agreed to share them with developers, crash reports and usage statistics, which we use only to fix and improve the apps. The legal basis is our legitimate interest in keeping the apps working (GDPR Art. 6(1)(f))."
   },
   priv_dev_none: {
-    ru: "Мы не продаём персональные данные, не передаём их для рекламы и не отслеживаем вас, поэтому не реагируем на сигнал Do Not Track. На этой странице нет файлов cookie, аналитики и сторонних шрифтов; она запоминает в браузере только выбранный язык.",
-    en: "We don't sell personal data or share it for advertising, and we don't track you, so we don't respond to Do Not Track signals. This page uses no cookies, analytics or third-party fonts; it remembers only your language choice in your browser."
+    ru: "Мы не продаём персональные данные, не передаём их для рекламы и не отслеживаем вас, поэтому не реагируем на сигнал Do Not Track. На этой странице нет файлов cookie, аналитики и сторонних шрифтов; она запоминает в браузере только выбранный язык. Приложения не предназначены для детей младше 16 лет, и мы сознательно не собираем их данные.",
+    en: "We don't sell personal data or share it for advertising, and we don't track you, so we don't respond to Do Not Track signals. This page uses no cookies, analytics or third-party fonts; it remembers only your language choice in your browser. The apps are not directed at children under 16, and we don't knowingly collect their data."
   },
   priv_rights_t: {
     ru: "Ваши права",
