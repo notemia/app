@@ -285,8 +285,8 @@ const T = {
     en: "Contact us"
   },
   support_email_d: {
-    ru: "Вопросы, ошибки, отзывы",
-    en: "Questions, bugs, feedback"
+    ru: "Вопросы и ошибки. Укажите приложение, его версию и устройство.",
+    en: "Questions and bugs. Include the app, its version and your device."
   },
   support_email_btn: {
     ru: "Написать письмо",
@@ -317,24 +317,24 @@ const T = {
     en: "Please don't send client data"
   },
   support_noclient_d: {
-    ru: "Чтобы помочь вам, нам не нужны ваши заметки, случаи или записи. Опишите проблему или пришлите снимок экрана без личных данных.",
-    en: "We don't need your notes, cases or records to help you. Describe the problem, or send a screenshot without personal details."
+    ru: "Опишите проблему или пришлите скриншот без личных данных.",
+    en: "Describe the problem or send a screenshot without personal details."
   },
   faq_q0: {
     ru: "Что это за приложения?",
     en: "What are these apps?"
   },
   faq_a0: {
-    ru: "Учебные справочники по гештальту, КПТ, транзакционному анализу и психоанализу: понятия, клинические сценарии, книги и практики. Ими пользуются как книгой с упражнениями. Личные записи — по желанию.",
-    en: "Study references for Gestalt, CBT, transactional analysis and psychoanalysis: concepts, clinical scenarios, books and practices. You use them like a book with exercises. Personal notes are optional."
+    ru: "Учебные справочники по гештальту, КПТ, транзакционному анализу и психоанализу: понятия, книги и упражнения.",
+    en: "Study references for Gestalt, CBT, transactional analysis and psychoanalysis: concepts, books and exercises."
   },
   faq_q1: {
     ru: "Приложения работают без интернета?",
     en: "Do the apps work offline?"
   },
   faq_a1: {
-    ru: "Да. Всё содержимое встроено в приложение. Интернет нужен только для покупок в App Store и для ссылок, которые вы открываете.",
-    en: "Yes. All content is built into each app. The internet is needed only for App Store purchases and for links you open."
+    ru: "Да. Интернет нужен только для покупок и ссылок.",
+    en: "Yes. The internet is needed only for purchases and links."
   },
   faq_q2: {
     ru: "Нужен ли аккаунт?",
@@ -353,20 +353,20 @@ const T = {
     en: "No. To keep them private, notes are left out of backups, so they stay on this device and are lost if you delete the app."
   },
   faq_q7: {
-    ru: "Как удалить свои данные?",
-    en: "How do I delete my data?"
+    ru: "Где хранятся записи и как их удалить?",
+    en: "Where are my notes, and how do I delete them?"
   },
   faq_a7: {
-    ru: "В настройках приложения выберите «Удалить все данные». При удалении приложения тоже стирается всё, что оно хранило на устройстве.",
-    en: "In the app's Settings, choose “Delete all data”. Deleting the app also removes everything it kept on the device."
+    ru: "Только на этом устройстве, без резервных копий. Удалить: Настройки → «Удалить все данные» или удалите приложение.",
+    en: "Only on this device, not in backups. To delete: Settings → “Delete all data”, or delete the app."
   },
   faq_q8: {
-    ru: "Покупки, восстановление и возврат",
-    en: "Purchases, restore and refunds"
+    ru: "Покупки",
+    en: "Purchases"
   },
   faq_a8: {
-    ru: "ТА мастерская бесплатна, покупок в ней нет. Покупки проходят через Apple. Чтобы восстановить Pro, откройте в приложении экран покупки и восстановите покупки с тем же Аккаунтом Apple. Возвраты обрабатывает Apple: запрос можно отправить на <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. Это не затрагивает ваших прав по законодательству вашей страны.",
-    en: "TA Mastery is free and has no purchases. Purchases go through Apple. To restore a Pro upgrade, open the purchase screen in the app and restore purchases with the same Apple Account. Apple handles refunds: request one at <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. This does not affect your rights under the law of your country."
+    ru: "ТА мастерская бесплатна. Восстановить покупку можно на экране покупки в приложении. Возврат: <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>.",
+    en: "TA Mastery is free. Restore a purchase on the app's purchase screen. Refunds: <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>."
   },
   faq_q3: {
     ru: "Это замена терапии?",
@@ -381,8 +381,8 @@ const T = {
     en: "Which devices are supported?"
   },
   faq_a5: {
-    ru: "iPhone и iPad с iOS или iPadOS 17 или новее, а если в App Store есть версия для Mac, то и Mac с macOS 14 или новее.",
-    en: "iPhone and iPad with iOS or iPadOS 17 or later and, where the App Store offers a Mac version, Mac with macOS 14 or later."
+    ru: "iPhone и iPad с iOS 17 или новее; Mac с macOS 14, если в App Store есть версия для Mac.",
+    en: "iPhone and iPad with iOS 17 or later; Mac with macOS 14 where the App Store offers it."
   },
   support_license: {
     ru: "Лицензия: <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\">стандартное лицензионное соглашение Apple</a>.",
