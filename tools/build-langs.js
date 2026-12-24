@@ -58,6 +58,10 @@ function build(lang, page, html) {
   // html lang + static flag
   html = html.replace(/<html lang="[^"]*">/, `<html lang="${lang.html}" data-static>`);
 
+  // the game's page in the same language (English is /junbi/ itself, Spain is /junbi/es/)
+  const junbi = { en: "", "es-es": "es/" }[lang.dir] ?? `${lang.dir}/`;
+  html = html.replace(/href="\/junbi\/ru\/"/g, `href="/junbi/${junbi}"`);
+
   // assets and links one level up
   html = html.replace(/(href|src)="(css\/|js\/|img\/)/g, '$1="../$2');
   html = html.replace(/href="index\.html#/g, 'href="index.html#');

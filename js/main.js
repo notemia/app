@@ -185,6 +185,8 @@ const T = {
     ru: "Приложения для психологов",
     en: "Apps for psychologists"
   },
+  footer_junbi:     { ru: "Junbi: игра про тхэквондо",           en: "Junbi: taekwondo game" },
+  junbi_href:       { ru: "/junbi/ru/",                          en: "/junbi/" },
   footer_copy:      { ru: "© 2026 Notemia apps. Все права защищены.", en: "© 2026 Notemia apps. All rights reserved." },
 
   // ── Support and privacy pages (legal text: keep in step with i18n/*.json) ──
