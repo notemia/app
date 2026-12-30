@@ -8,6 +8,7 @@ h1{margin:0}h1 img{display:block;width:min(27rem,74vw);height:auto;margin:0 auto
 .wall{background:var(--sea) url(wall.jpg) center top/cover;color:var(--chalk);text-align:center;padding:2.25rem 0 clamp(5rem,13vw,10rem)}
 .sub{font-size:clamp(1.9rem,5vw,3rem);line-height:1.15;margin:1rem 0 1.1rem}
 .soon{display:inline-block;background:var(--sun);color:var(--ink);font-size:clamp(1.2rem,3vw,1.5rem);line-height:1.2;margin:0;padding:.55rem 1.3rem .6rem;clip-path:polygon(0 7%,31% 0,62% 5%,99% 0,100% 92%,70% 100%,34% 95%,1% 100%)}
+a.soon{text-decoration:none}a.soon:hover,a.soon:focus-visible{text-decoration:underline}
 .needs{margin:.7rem 0 0}
 .film{margin:calc(-1*clamp(3.2rem,10vw,8rem)) auto 0;position:relative}
 .film video{display:block;box-sizing:content-box;width:calc(100% - 1rem);height:auto;aspect-ratio:1280/590;background:var(--deep);border:.5rem solid var(--chalk);box-shadow:0 .6rem 1.6rem rgb(44 22 26/.35)}
